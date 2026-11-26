@@ -1,12 +1,10 @@
 ## Hi there 👋
 
 
-- 🌱 I’m currently learning web development
-- 👯 I’m looking to collaborate on web development project
-- 🤔 I’m looking for help with web development
-- 💬 Ask me about ...
+- 🌱 I’m currently learning web development and software development
+- 👯 I’m looking to collaborate on web development and software development project
+- 🤔 I’m looking for help with web development and software development
 - 📫 How to reach me: Instagram- mahbub_8022 / Facebook- mahbub8022
-- 😄 Pronouns: Me
 - ⚡ Fun fact: I love coding
 
 
